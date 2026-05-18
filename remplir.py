@@ -6,7 +6,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 URL_QUESTIONNAIRE = "https://educ.sphinxonline.net/tiny/a/wvjfdvmi"
-NOMBRE_REPONDANTS = 2
+NOMBRE_REPONDANTS = 1
 SUJET_QUESTIONNAIRE = "Le tourisme a Binic-Etables-sur-Mer et Saint-Quay-Portrieux en Bretagne : sejours, frequence, attentes des visiteurs"
 
 # Mode debug : True => dump complet du DOM des questions a chaque etape bloquee
